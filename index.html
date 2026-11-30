@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#0b0b0d" />
+    <title>MathTube — Biblioteca de Matemática Aplicada</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" id="homeLink"
+        ><span class="logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M50 5 L89 27 L89 73 L50 95 L11 73 L11 27 Z" fill="#211519" stroke="#ff4658" stroke-width="3"/><path d="M65 29 H35 L53 50 L35 71 H65" stroke="#f5f5f7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="50" cy="5" r="4" fill="#ff4658"/><circle cx="89" cy="73" r="4" fill="#ff4658"/><circle cx="11" cy="73" r="4" fill="#ff4658"/></svg></span
+        ><span>MathTube<small>MATEMÁTICA APLICADA À TI</small></span></a
+      >
+      <nav id="nav">
+        <button class="navbtn active" data-view="home">Biblioteca</button
+        ><button class="navbtn" data-view="about">Sobre o projeto</button>
+      </nav>
+      <button
+        class="mobile"
+        id="mobile"
+        aria-label="Abrir ou fechar menu"
+        aria-controls="nav"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+    </header>
+    <main>
+      <section id="homeView" class="view active">
+        <section class="hero">
+          <div>
+            <span class="eyebrow">● DICIONÁRIO DIGITAL INTERATIVO</span>
+            <h1>A matemática aplicada à <span class="red">tecnologia.</span></h1>
+            <p>
+              Revise os conceitos estudados em aula, acompanhe exemplos resolvidos e explore
+              aplicações didáticas em sistemas e plataformas de vídeo como o YouTube.
+            </p>
+            <div class="stats">
+              <div><b>08</b><small>módulos</small></div>
+              <div><b>07</b><small>módulos baseados em aula</small></div>
+              <div><b>∞</b><small>possibilidades de aprender</small></div>
+            </div>
+          </div>
+          <div class="art">
+            <div class="orbit o1"></div>
+            <div class="orbit o2"></div>
+            <div class="math-emblem"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M50 5 L89 27 L89 73 L50 95 L11 73 L11 27 Z" fill="#211519" stroke="#ff4658" stroke-width="3"/><path d="M65 29 H35 L53 50 L35 71 H65" stroke="#f5f5f7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="50" cy="5" r="4" fill="#ff4658"/><circle cx="89" cy="73" r="4" fill="#ff4658"/><circle cx="11" cy="73" r="4" fill="#ff4658"/></svg></div>
+            <span class="float formula">f(x) = y</span
+            ><span class="float matrix">[ 1 0 ]<br />[ 0 1 ]</span
+            ><span class="float graph">● ─ ●<br />╲ ● ╱</span
+            ><small class="caption">CONCEITO → APLICAÇÃO → VALIDAÇÃO</small>
+          </div>
+        </section>
+        <section class="search-area">
+          <div class="search">
+            <span>⌕</span
+            ><input
+              aria-label="Buscar conceito ou situação de TI"
+              id="search"
+              type="search"
+              placeholder="Busque um conceito ou situação de TI..."
+            /><button id="clear" aria-label="Limpar busca">×</button>
+          </div>
+          <div class="searchmeta">
+            <span id="count" role="status" aria-live="polite">8 módulos disponíveis</span
+            ><span>BUSCA POR CONCEITO OU SITUAÇÃO</span>
+          </div>
+        </section>
+        <section class="catalog">
+          <div class="heading">
+            <div>
+              <span class="eyebrow">EXPLORE A BIBLIOTECA</span>
+              <h2>O que você quer entender?</h2>
+            </div>
+            <div class="switch">
+              <button id="topics" class="selected">Tópicos matemáticos</button
+              ><button id="situations">Situações de TI e vídeos</button>
+            </div>
+          </div>
+          <div id="grid" class="grid"></div>
+          <div id="empty" class="empty hidden">
+            <h3>Nenhum resultado encontrado</h3>
+            <p>Tente “probabilidade”, “vídeos” ou “reprodução”.</p>
+          </div>
+        </section>
+        <section id="foundations" class="foundations" aria-labelledby="foundationsTitle"></section>
+        <section class="flow">
+          <div class="heading">
+            <div>
+              <span class="eyebrow">COMO FUNCIONA</span>
+              <h2>Do conceito à validação</h2>
+            </div>
+            <p>Entenda o problema, escolha o modelo e justifique a resposta.</p>
+          </div>
+          <div class="steps">
+            <article>
+              <small>01</small><b>⌕</b>
+              <h3>Encontre</h3>
+              <p>Identifique o problema, as variáveis e as condições importantes.</p>
+            </article>
+            <span>→</span>
+            <article>
+              <small>02</small><b>▤</b>
+              <h3>Compreenda</h3>
+              <p>Estude a definição, a representação e a resolução passo a passo.</p>
+            </article>
+            <span>→</span>
+            <article>
+              <small>03</small><b>∑</b>
+              <h3>Teste</h3>
+              <p>Compare casos, confira as hipóteses e explique o resultado.</p>
+            </article>
+          </div>
+        </section>
+      </section>
+      <section id="detailView" class="view detail">
+        <button id="back" class="back">← Voltar à biblioteca</button>
+        <div id="detail"></div>
+      </section>
+      <section id="aboutView" class="view about">
+        <span class="eyebrow">SOBRE O PROJETO</span>
+        <h1>Matemática aplicada, <span class="red">sem mistério.</span></h1>
+        <p class="lead">
+          O MathTube é um dicionário digital acadêmico de Matemática Computacional Aplicada. Reúne
+          os conceitos dos materiais de aula, exemplos resolvidos e aprofundamentos complementares,
+          conectando a teoria a sistemas e plataformas de vídeo.
+        </p>
+        <div class="aboutgrid">
+          <article>
+            <b>◎</b>
+            <h3>Objetivo</h3>
+            <p>
+              Relacionar a linguagem matemática estudada em aula a problemas de TI, com definições,
+              propriedades, exemplos resolvidos e atividades para praticar.
+            </p>
+          </article>
+          <article>
+            <b>⌘</b>
+            <h3>Metodologia</h3>
+            <p>
+              Analisar o problema, identificar variáveis e constantes, modelar, resolver e
+              interpretar a resposta. Os módulos indicam os materiais de origem e seus limites.
+            </p>
+          </article>
+          <article>
+            <b>✓</b>
+            <h3>Validação</h3>
+            <p>
+              Comparar casos por cálculos, tabelas-verdade e demonstrações. Testar exemplos
+              numéricos não substitui uma prova geral quando ela é necessária.
+            </p>
+          </article>
+        </div>
+        <section id="courseSources" class="course-sources" aria-labelledby="sourcesTitle"></section>
+        <section class="team" aria-labelledby="teamTitle">
+          <span class="eyebrow">EQUIPE DO MATHTUBE</span>
+          <h2 id="teamTitle">Integrantes do projeto</h2>
+          <ul class="teamgrid">
+            <li>
+              <h3>Bruno Henrique</h3>
+              <p>RA: 312611106</p>
+              <p>Análise e Desenvolvimento de Sistemas</p>
+            </li>
+            <li>
+              <h3>Gustavo Lopes</h3>
+              <p>RA: 312610410</p>
+
+              <p>Análise e Desenvolvimento de Sistemas</p>
+            </li>
+            <li>
+              <h3>Lucas Ribeiro</h3>
+              <p>RA: 312610782</p>
+              <p>Análise e Desenvolvimento de Sistemas</p>
+            </li>
+            <li>
+              <h3>Matheus Jarrete</h3>
+              <p>RA: 312611765</p>
+              <p>Ciência da Computação</p>
+            </li>
+            <li>
+              <h3>Matheus Serpeloni</h3>
+              <p>RA: 312611902</p>
+              <p>Análise e Desenvolvimento de Sistemas</p>
+            </li>
+            <li>
+              <h3>Nicholas Alves</h3>
+              <p>RA: 312611096</p>
+              <p>Análise e Desenvolvimento de Sistemas</p>
+            </li>
+            <li>
+              <h3>Pedro Ferreira</h3>
+              <p>RA: 312611247</p>
+              <p>Ciência da Computação</p>
+            </li>
+            <li>
+              <h3>Rhuan Beserra</h3>
+              <p>RA: 312611926</p>
+              <p>Ciência da Computação</p>
+            </li>
+            <li>
+              <h3>Sarah Santos</h3>
+              <p>RA: 312611829</p>
+              <p>Análise e Desenvolvimento de Sistemas</p>
+            </li>
+            <li>
+              <h3>Vitor Rodrigues</h3>
+              <p>RA: 312610775</p>
+              <p>Ciência da Computação</p>
+            </li>
+          </ul>
+        </section>
+        <aside class="notice">
+          <b>Nota acadêmica</b>
+          <p>
+            Os modelos e números são hipotéticos e têm finalidade educacional. Não representam dados
+            internos do YouTube.
+          </p>
+        </aside>
+      </section>
+    </main>
+    <footer>
+      <b class="footer-brand"><span class="logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M50 5 L89 27 L89 73 L50 95 L11 73 L11 27 Z" fill="#211519" stroke="#ff4658" stroke-width="3"/><path d="M65 29 H35 L53 50 L35 71 H65" stroke="#f5f5f7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="50" cy="5" r="4" fill="#ff4658"/><circle cx="89" cy="73" r="4" fill="#ff4658"/><circle cx="11" cy="73" r="4" fill="#ff4658"/></svg></span> MathTube</b><span>Projeto acadêmico • Matemática Computacional Aplicada</span
+      ><span>Aprender · Modelar · Validar</span>
+    </footer>
+    <script src="content.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
