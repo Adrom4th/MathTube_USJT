@@ -70,4 +70,15 @@ O MathTube possui caráter educacional e demonstrativo, não apresentando víncu
 
 ## Integrantes do projeto
 
-| Integr
+| Integrante        | Registro Acadêmico (RA) |
+| ----------------- | ----------------------- |
+| Bruno Henrique    | 312611106               |
+| Gustavo Lopes     | 312610410               |
+| Lucas Ribeiro     | 312610782               |
+| Matheus Jarrete   | 312611765               |
+| Matheus Serpeloni | 312611902               |
+| Nicholas Alves    | 312611096               |
+| Pedro Ferreira    | 312611247               |
+| Rhuan Beserra     | 312611926               |
+| Sarah Santos      | 312611829               |
+| Vitor Rodrigues   | 312610775               |
